@@ -10,6 +10,6 @@ This is the opposite of the stock example from the Add-on's description.  It mov
    *(for the top level of the site)*  
    ```http://$h/```  
    *(for the current page)*  
-   ```http://$h/$p```
+   ```http://$h$p```
 
 I suggest ticking *Use the action as the menu label*.
