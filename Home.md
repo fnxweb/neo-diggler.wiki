@@ -10,6 +10,7 @@ So, OK, here's a rough start:
 
 # Example custom actions
 ## Normal action examples
+* [[Switch to Amazon Smile]]
 * [[Switch to https]]
 ## Javascript actions
 * [[Edit current URL parameters (GET arguments)]]
