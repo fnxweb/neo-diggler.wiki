@@ -50,3 +50,7 @@ div.innerHTML = inner
 ```javascript
 javascript:for(let a in url=window.location.href.split("?"),args=url[1].split("&"),div=document.createElement("div"),div.id="__div_",document.getElementsByTagName("body")[0].appendChild(div),div.style="position:fixed;width:75%;height:75%;border:2px solid;border-radius:8px;top:12.5%;left:12.5%;z-index:1000000;background:#fff;padding:1em",inner=`<p><span>Host</span><br><input style="width:95%" id="__srv_" type="text" value="${url[0]}">`,Object.keys(args)){let b=args[a].split("=");inner+=`<p><span id="__key_${a}_">${b[0]}</span><br><input style="width:95%" id="__val_${a}_" type="text" value="${b[1]}">`}apply="let div=document.getElementById('__div_'),targ=document.getElementById('__srv_').value+'?',idx=-1;for(;;){let a=document.getElementById(`__key_${++idx}_`);if(!a)break;0<idx&&(targ+='&'),targ+=a.innerText+'='+document.getElementById(`__val_${idx}_`).value}window.location.href=targ",inner+=`<p><input type="button" value="Go" onclick="${apply}">`,div.innerHTML=inner
 ```
+
+# Problems
+* No scrolling when too many parameters
+* No option to escape from the parameters dialog and return to the already opened page
